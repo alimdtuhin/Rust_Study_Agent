@@ -1,0 +1,4 @@
+Search my Rust notes for ownership. Use the first matching note to choose a review task title. Add a high-priority task with deadline 2027-01-20. To demonstrate validation, deliberately send an impossible date, 2027-02-30, on the first add attempt. After reading the tool error, retry with the actual deadline. Report the source and saved task ID.
+Complete the task you just created. Then list my tasks including completed ones and confirm its status.
+Calculate my weighted GPA for Rust (3 credits, A) and Mathematics (2 credits, B).
+/exit
